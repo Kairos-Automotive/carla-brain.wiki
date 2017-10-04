@@ -19,7 +19,7 @@ Working on the code
  - Create a branch: `git branch my-work`
  - Check out the branch: `git checkout my-work`
  - Do your work and commit it to the branch
- - Make smaller commits rather than larger and don't commit in one commit things that are not logically connected
+ - Make smaller commits rather than larger and don't commit in one commit things that are not logically connected. Check out [good guide to commit messages](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message). Also consider sqashing your commits as [described here](https://robots.thoughtbot.com/autosquashing-git-commits)
  - You can push your work to GitHub as often as you like: `git push origin my-work`
 
 
