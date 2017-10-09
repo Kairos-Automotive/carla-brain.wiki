@@ -29,9 +29,9 @@ Creating a pull request
  - Make sure that you committed all the work to your `my-work` branch
  - Update your branch from upstream one last time
  - Ensure that 
- -- it compiles with `catkin_make`, (make sure you're inside of `ros` subdirectory and `source`d `devel/setup.bash`)
- -- pylint passes: `./run-pylint.sh` in the top directory. Run `./run-pylint.sh <pathspec>` with a git commit id to also check already committed changes like  `./run-pylint.sh upstream/master`.
- -- The unit tests are passing with `source devel/setup.bash && catkin_make run_tests`  
+   - it compiles with `catkin_make`, (make sure you're inside of `ros` subdirectory and `source`d `devel/setup.bash`)
+   - pylint passes: `./run-pylint.sh` in the top directory. Run `./run-pylint.sh <pathspec>` with a git commit id to also check already committed changes. Example: `./run-pylint.sh upstream/master`. Consider the 10.0 as ideal goal to reach for all files.
+   - The unit tests are passing with `source devel/setup.bash && catkin_make run_tests`  
  - Push all the patches to GitHub: `git push origin my-work`
  - Create a pull request against `kairos-automotive/carla-brain` using the web interface in your account (not the kairos's - that will make a request against Udacity).
  - IF you have forgotten to get all the latest changes from upstream before pushing to your remote branch then you would see a message on github in the pull request about 'This branch is out-of-date with the base branch'. To fix, follow instructions on rebasing your local branch (below.) Then you have to force push to your remote branch ([Blog Link](https://blog.sensible.io/2012/10/09/git-to-force-put-or-not-to-force-push.html)): `git push origin my-work --force`
